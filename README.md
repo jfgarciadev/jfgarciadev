@@ -2,8 +2,6 @@
 
 Me chamo Juan Felipe, tenho 25 anos e amo empreender e desenvolver
 
-Atualmente trabalho  na Minu [(@minutrade)](https://github.com/Minutrade)
-
 **Linguagens e ferramentas:**
 
 <p align="center">
