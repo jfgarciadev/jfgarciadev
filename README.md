@@ -1,48 +1,61 @@
-### Olá pessoal, Sejam Bem vindos ao meu perfil ☕
+# Olá — Juan Felipe (jfgarciadev)
 
-Me chamo Juan Felipe, tenho 25 anos e amo empreender e desenvolver
-
-**Linguagens e ferramentas:**
+Desenvolvedor front‑end & full‑stack — React, TypeScript e Node.js. Interesse em segurança de aplicações e produtos web. Aberto a oportunidades.
 
 <p align="center">
-
-  <div align="center">
-    <img alt="Visual Studio Code" src="https://img.icons8.com/fluent/48/000000/visual-studio-code-2019.png" />
-    <img alt="HTML5" src="https://img.icons8.com/color/48/000000/html-5.png" />
-    <img alt="CSS3" src="https://img.icons8.com/color/48/000000/css3.png" />
-    <img alt="JavaScript" src="https://img.icons8.com/color/48/000000/javascript.png" />
-    <img alt="Git" src="https://img.icons8.com/color/48/000000/git.png" />
-    <img alt="GitHub" src="https://img.icons8.com/fluent/48/000000/github.png" />
-    <img src="https://img.icons8.com/color/48/000000/gitlab.png"/>
-    <img alt="React | React Native" src="https://img.icons8.com/color/48/000000/react-native.png" />
-    <img alt="NodeJs" src="https://img.icons8.com/color/48/000000/nodejs.png"/>
-    <img alt="Docker" src="https://img.icons8.com/color/48/000000/docker.png"/>
-    <img alt="Kubernetes" src="https://img.icons8.com/color/48/000000/kubernetes.png"/>
-    <img alt="Jenkins" src="https://img.icons8.com/color/48/000000/jenkins.png"/>
-    <img alt="CircleCi" src="https://img.icons8.com/color/48/000000/circleci.png"/>
-    <img alt="MongoDB" src="https://img.icons8.com/color/48/000000/mongodb.png"/>
-    <img alt="Php" src="https://img.icons8.com/officel/48/000000/php-logo.png"/>
-    <img alt="MySQL" src="https://img.icons8.com/ios-filled/48/4a90e2/mysql-logo.png"/>
-  </div>
+  <img src="https://github-readme-stats.vercel.app/api?username=jfgarciadev&show_icons=true&theme=merko" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jfgarciadev&layout=compact&theme=merko" alt="Top Languages" />
 </p>
 
 ---
 
-**Status do Meu Github:**
+## Sobre mim
 
-<p align="center">
-  
-  [![GitHub Streak](https://streak-stats.demolab.com?user=jfgarciadev&theme=merko&hide_border=true)](https://git.io/streak-stats)
-  
-  ---
-  
-  ![Jokes Card](https://readme-jokes.vercel.app/api)
+Sou Juan Felipe, desenvolvo aplicações web com foco em interfaces e experiências para o usuário. Tenho experiência em React, TypeScript e Node.js, e me interesso por segurança, performance e entrega contínua.
 
-</p>
+## Projetos em destaque
 
+- **device-activity-tracker** — PoC sobre vazamento de padrões de atividade através de receipts e RTT (privacy/security).  
+  https://github.com/jfgarciadev/device-activity-tracker
 
-<div align="right">
-  
-![ViewCount](https://views.whatilearened.today/views/github/jfgarciadev/QuintansC.svg)
+- **Teste-front-end-IBM** — Desafio em TypeScript mostrando componentização e boas práticas front-end.  
+  https://github.com/jfgarciadev/Teste-front-end-IBM
 
-</div>
+- **sindico-app** — Aplicação com UI/UX e deploy (Vercel); bom para demonstrar produto e fluxo de usuário.  
+  https://github.com/jfgarciadev/sindico-app
+
+- **RRinfo** — Projeto com site/landing que apresenta trabalho mais completo (frontend + deploy).  
+  https://github.com/jfgarciadev/RRinfo
+
+---
+
+## Skills
+
+- Linguagens: JavaScript, TypeScript, PHP
+- Front-end: React, Next.js, CSS3
+- Back-end: Node.js, Express
+- Banco de dados: MongoDB, MySQL
+- DevOps / Infra: Docker, Vercel, CI/CD
+- Outros: Git, testes, boas práticas de código
+
+---
+
+## Como contribuir / Run locally
+
+1. Clone o repositório do projeto que deseja executar
+2. Instale dependências: `npm install` ou `yarn`
+3. Rode em desenvolvimento: `npm run dev` ou `yarn dev`
+
+Para projetos específicos, veja o README de cada repositório para instruções detalhadas.
+
+---
+
+## Contato
+
+- GitHub: https://github.com/jfgarciadev
+- LinkedIn: (adicione seu perfil aqui)
+- Email: (adicione seu email aqui)
+
+---
+
+*Se quiser, eu posso ajustar textos (bio curta e média) ou abrir um Pull Request com outras alterações nos READMEs dos repositórios fixados.*
